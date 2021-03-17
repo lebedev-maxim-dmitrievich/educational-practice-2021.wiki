@@ -1,11 +1,3 @@
-Внедрение пр. р-л. (Н.С.Николаева)
-
-[Лабораторные работы на облачном хранилище](https://drive.google.com/drive/folders/1iTfopnFnva7qZ1xPewKEj7t68HGDzhOH?usp=sharing)
-
-Обеспечение качества ПО (А.Ю.Сазонова)
-
-[Лабораторные работы на облачном хранилище](https://drive.google.com/drive/folders/1a9U8_jGpHTT9y2sf4JDnZ2eWQOFTOADr?usp=sharing)
-
 Учебная практика 2021 (Ж.Е.Фролова)
 
 1. [КС средства EA](https://github.com/lebedev-maxim-dmitrievich/educational-practice-11-02-2021/wiki/%D0%9A%D0%A1-%D1%81%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%B0-EA)
@@ -26,4 +18,12 @@
 13. [ПК4.4.Анализ и обоснование выбора антивирусного программного обеспечения](https://github.com/lebedev-maxim-dmitrievich/educational-practice-2021/wiki/%D0%9F%D0%9A4.4.%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D0%B8-%D0%BE%D0%B1%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B2%D1%8B%D0%B1%D0%BE%D1%80%D0%B0-%D0%B0%D0%BD%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D1%81%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)
 14. [ПК4.4.Установка и настройка выбранной программы](https://github.com/lebedev-maxim-dmitrievich/educational-practice-2021/wiki/%D0%9F%D0%9A4.4.%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B)
 15. [ПК4.4.Построение матрицы разграничения прав доступа для собственного прикладного приложения](https://github.com/lebedev-maxim-dmitrievich/educational-practice-2021/wiki/%D0%9F%D0%9A4.4.%D0%9F%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B-%D1%80%D0%B0%D0%B7%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%B0%D0%B2-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F)
+
+Внедрение пр. р-л. (Н.С.Николаева)
+
+16. [Лабораторные работы на облачном хранилище](https://drive.google.com/drive/folders/1iTfopnFnva7qZ1xPewKEj7t68HGDzhOH?usp=sharing)
+
+Обеспечение качества ПО (А.Ю.Сазонова)
+
+17. [Лабораторные работы на облачном хранилище](https://drive.google.com/drive/folders/1a9U8_jGpHTT9y2sf4JDnZ2eWQOFTOADr?usp=sharing)
 
