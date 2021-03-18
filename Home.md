@@ -27,3 +27,6 @@
 
 17. [Лабораторные работы на облачном хранилище](https://drive.google.com/drive/folders/1a9U8_jGpHTT9y2sf4JDnZ2eWQOFTOADr?usp=sharing)
 
+Курсовой проект 2021
+
+18. [Курсовой проект "Контроль личных расходов"](https://drive.google.com/drive/folders/1g7NKq85LtIvgIQ663luz_I5pC91ZLi8P?usp=sharing)
